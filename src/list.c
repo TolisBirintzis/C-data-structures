@@ -1,6 +1,6 @@
 #include <stdlib.h>
 #include <string.h>
-#include "../includes/list.h"
+#include "../includes/test_list.h"
 
 void list_init(List* list , void (*destroy)(void *data)) {
     list->size = 0;

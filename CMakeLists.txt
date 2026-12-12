@@ -3,6 +3,6 @@ project(C_data_structures C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(C_data_structures tests/list.c
+add_executable(C_data_structures tests/test_list.c
         src/list.c
-        includes/list.h)
+        includes/test_list.h)
